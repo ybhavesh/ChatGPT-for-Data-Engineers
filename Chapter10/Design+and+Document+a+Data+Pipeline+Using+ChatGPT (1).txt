@@ -1,0 +1,13 @@
+Prompt 1: 
+
+Design a data pipeline to process CSV transaction files from multiple retail stores. Files arrive daily in S3. The pipeline should clean data, perform quality checks, enrich the data with store metadata, and load it into Redshift. Include tools like AWS Glue, Lambda, and Airflow. Also provide an architectural explanation.
+
+Prompt 2:
+
+Write a PySpark AWS Glue job to read transaction data from an S3 path, drop nulls, convert date fields to timestamp, join with store metadata, and write output in parquet to another S3 path.
+
+Prompt 3:
+
+Generate a markdown document that explains the design and flow of the data pipeline described above. Include sections for tools used, architecture overview, data flow, error handling, and scheduling.
+
+

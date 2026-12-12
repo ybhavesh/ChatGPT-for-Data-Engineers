@@ -1,0 +1,20 @@
+Prompt 1:
+
+Write a PySpark Structured Streaming job that reads JSON from Kafka topic 'delivery_logs', validates against a delivery schema, and filters out records missing 'timestamp' or 'status'.
+
+Prompt 2:
+
+Enhance the above PySpark job by joining delivery logs with a 'location_lookup' table in PostgreSQL using 'location_id' to fetch city and region details.
+
+Prompt3: 
+
+Append enriched delivery logs to a PostgreSQL table named 'processed_logs'. Use batch write with error handling.
+
+Prompt 4:
+
+Write a Python script to query delayed deliveries (>2 hrs) from PostgreSQL, export to CSV, and send email using SMTP to a list of managers.
+
+Prompt 5: 
+
+Create an Airflow DAG that runs every day at 7 AM. It should trigger the ETL Spark job, wait for its completion, then run the reporting script and send an email. Add retry and alerting mechanisms.
+

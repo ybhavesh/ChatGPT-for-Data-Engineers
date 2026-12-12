@@ -1,0 +1,54 @@
+Act as a professional Big Data developer.
+
+I want you to generate a complete end-to-end project 
+Titled:  "Learn Apache Spark to Generate Weblog Reports for Websites"
+
+The project should include the following components:
+
+1. Project Overview / Documentation  
+   - Objective of the project  
+   - Description of the weblog dataset (41 attributes)  
+   - Real-world use case (eCommerce sites like Flipkart, Amazon)  
+   - Architecture diagram 
+	Raw Weblog -> Spark Core Processing -> Spark SQL -> Chart (Zeppelin Dashboard)  
+   - Tools used: Apache Spark, Spark SQL, Apache Zeppelin  
+   - Flow: Data (TXT) → Spark → Spark SQL → Zeppelin Dashboards
+
+2.  Environment Setup Instructions  
+   - Step-by-step setup for Apache Zeppelin with Spark (on Ubuntu or Docker)  
+   - JAVA installation instructions  
+   - Zeppelin interpreter configuration  
+   
+3. Dataset Structure  
+   - Data Level Details (Columns : Timestamp, Report Type, Target, Referrer, Link , Session Id, Session Count, Page Title, Load Time, View Time, Embedded, Cookie, HS Response Time, Prefetch Element, Elements in Hints, Hint Already Seen, Viewed for 1st time Prefetched, Viewed 1st time not Prefetched, Conx Speed, Conx Type, Prev Conx Type, Visits to Order, Days to Order, Visit Freq, Purchase Freq, Vis Chip, Time in Session, Preproc Rules, Seconds since last page, Screen Resolution, Color Depth, Cookies Enabled, Referring URL, Product 1st Visit, Flash Version, User Agent, Remote IP, Serial, Target Matches, Normalized Target, Third Party Cookie Enabled	
+   - Sample structure of `Data.txt` file  below are few Records
+1558143813}Daily}www.jabong.com}www.qq.com}www.jabong.com/Mens Footware/}9ab10bc2-a28b-431d-9e4f-f3dad87f3712}2}Mens Footware}1558154249742}10}true}false}NO}YES}NO}false}NO}true}3G}CDMA}WiMax}35}12}3}4}VISA}1558155246}fc_prod_view=Mens Footware}23}1280 x 720}4-bit color}NO}www.qq.comMens Footware}YES}Adobe Flash Professional CS5.5 (11.5)}Internet Explorer}192.168.10.1}iOS 8}www.jabong.com/Mens Footware}www.qq.com/5116}YES}
+1558143813}Daily}www.homeshop18.com}www.qzone.qq.com}www.homeshop18.com/Kids Clothing/}87e8b7b6-b0ce-466a-8421-08951f63832c}13}Kids Clothing}1558154251245}22}true}true}NO}YES}YES}true}YES}true}H}LTE}GSM}12}10}6}1}VISA}1558155248}fc_prod_view=Kids Clothing}5}432 x 240}8-bit color}YES}www.qzone.qq.comKids Clothing}YES}Adobe Flash Professional CC 2014 (14)}Google Chrome}192.168.15.1}iOS 7}www.homeshop18.com/Kids Clothing}www.qzone.qq.com/1275}YES}
+1558143813}Daily}www.bestbuy.com}www.renren.com}www.bestbuy.com/Mobile/}72226733-9922-4c85-af39-67147ab67abd}3}Mobile}1558154252746}4}true}false}NO}YES}NO}false}NO}false}H}GSM}GSM}18}1}8}3}Discover}1558155249}fc_prod_view=Mobile}9}1280 x 720}7-bit color}YES}www.renren.comMobile}YES}Macromedia Flash 8}UC Browser}192.168.1.1}Android 4.4 to 4.4.4: Android KitKat}www.bestbuy.com/Mobile}www.renren.com/7889}YES}
+  
+   
+4.  Spark Project Code(Scala inside Zeppelin)  
+   - Case class or schema definition  
+   - Loading and parsing text data  
+   - Creating RDD → DataFrame  
+   - Registering Temp View  
+   - Running Spark SQL queries to generate the following reports:
+     - Session Report  
+     - Page Views Report  
+     - New Visitor Report  
+     - Referrer Domains Report  
+     - Target Domains Report  
+     - Referring URL Report  
+     - Top IP Addresses Report  
+     - Search Query Report  
+     - Device & Browser Analysis  
+     - Mobile Connection & Payment Type Report
+
+5. Zeppelin Dashboard Guide  
+   - How to create visualizations (bar, pie, table) for above queries  
+   - Zeppelin paragraph structure  
+   - Markdown formatting for dashboard presentation  
+   - Exporting dashboard as `.zpln` file
+
+
+Please structure the output clearly with code blocks, headings, and explanations. 
