@@ -1,0 +1,221 @@
+Code Generation & Translation
+=====================
+
+1) Write PySpark, SQL, and Python scripts
+
+Could you please write Pyspark code for Customer Data Analysis
+Could you please write SQL for Customer Data Analysis
+Could you please write Python script for Customer Data Analysis
+
+
+2) Convert SQL queries into PySpark DataFrames
+
+Could you please convert the below SQL to PySpark DataFrame
+
+SELECT customer_id,
+       CASE 
+           WHEN spend_amount < 100 THEN 'Low Spend'
+           WHEN spend_amount BETWEEN 100 AND 500 THEN 'Medium Spend'
+           ELSE 'High Spend'
+       END AS spend_bracket
+FROM customer_data;
+
+
+3) Generate boilerplate code for Airflow, dbt, etc.
+
+Could you please write the Airflow code to define task dependencies clearly that is task B runs after task A is successful
+
+
+ETL Design Support
+==============
+
+1) Plan ETL pipeline steps
+
+Could you please plan ETL pipeline step for CSV to Database Use Case: Load sales data from CSV into a SQL database with code in details
+
+2) Suggest schema designs
+
+Could you please suggest schema design for Use Case: E-Commerce Sales Platform
+You want to store and analyze data related to:
+
+Customers
+Products
+Orders
+Payments
+Categories
+
+
+3) Recommend partitioning strategies
+
+Could you please suggest partitioning strategies for Use Case: E-Commerce Sales Platform
+You want to store and analyze data related to:
+
+Customers
+Products
+Orders
+Payments
+Categories
+
+
+4) Identify performance bottlenecks
+
+Could you identify performance bottlenecks for E-Commerce Sales Platform
+You want to store and analyze data related to:
+
+Customers
+Products
+Orders
+Payments
+Categories
+
+
+Data Quality Checks & Unit Tests
+======================
+
+1) Generate PyTest or unit test templates
+
+Create a pytest for Customer Data Analysis
+Create a unit test for Customer Data Analysis in Java
+
+2) Suggest data quality assertions
+
+Create a data quality assertions for E-Commerce Sales Platform
+Let's assume we have a dataset with the following columns:
+
+Customers: customer_id, name, email, registration_date
+Orders: order_id, customer_id, order_date, order_amount
+Products: product_id, product_name, category, price
+Payments: payment_id, order_id, payment_date, payment_amount
+
+
+3) Write tests for nulls, duplicates, ranges
+
+Please write tests for nulls, duplicates, ranges for E-Commerce Sales Platform
+Let's assume we have a dataset with the following columns:
+Customers: customer_id, name, email, registration_date
+Orders: order_id, customer_id, order_date, order_amount
+Products: product_id, product_name, category, price
+Payments: payment_id, order_id, payment_date, payment_amount
+
+
+4) Create test cases for Spark jobs
+
+Create a Test Case for Spark Jobs on Telecom Customer Churn on
+1) Data Loading Test
+2) Null Values Test
+3) Data Types Test
+4) Feature Engineering Test
+5) Model Training Test
+6) Model Evaluation Test
+
+
+Debugging & Error Explanation
+=====================
+
+1) Explain error messages
+
+Could you please explain error message ArrayIndexOutOfBoundsException in Java 
+Could you please explain error message ClassCastException  in Java 
+
+2) Suggest fixes for stack traces  
+
+Suggest fixes for below stack trace
+
+Exception in thread "main" java.lang.NullPointerException
+        at com.example.myproject.Book.getTitle(Book.java:16)
+        at com.example.myproject.Author.getBookTitles(Author.java:25)
+        at com.example.myproject.Bootstrap.main(Bootstrap.java:14)
+
+3) Translate logs into human language
+
+Could you please translate blow log into human language
+
+54.36.149.41 - - [22/Jan/2019:03:56:14 +0330] "GET /filter/27|13%20%D9%85%DA%AF%D8%A7%D9%BE%DB%8C%DA%A9%D8%B3%D9%84,27|%DA%A9%D9%85%D8%AA%D8%B1%20%D8%A7%D8%B2%205%20%D9%85%DA%AF%D8%A7%D9%BE%DB%8C%DA%A9%D8%B3%D9%84,p53 HTTP/1.1" 200 30577 "-" "Mozilla/5.0 (compatible; AhrefsBot/6.1; +http://ahrefs.com/robot/)" "-"
+31.56.96.51 - - [22/Jan/2019:03:56:16 +0330] "GET /image/60844/productModel/200x200 HTTP/1.1" 200 5667 "https://www.zanbil.ir/m/filter/b113" "Mozilla/5.0 (Linux; Android 6.0; ALE-L21 Build/HuaweiALE-L21) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.158 Mobile Safari/537.36" "-"
+31.56.96.51 - - [22/Jan/2019:03:56:16 +0330] "GET /image/61474/productModel/200x200 HTTP/1.1" 200 5379 "https://www.zanbil.ir/m/filter/b113" "Mozilla/5.0 (Linux; Android 6.0; ALE-L21 Build/HuaweiALE-L21) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.158 Mobile Safari/537.36" "-"
+
+4) Recommend debugging approaches
+
+Recommend debugging approaches for Apache Spark Job for Customer Data Analysis 
+
+Documentation & Reporting
+===================
+
+1) Auto-generate docstrings & function comments
+
+Could you please Generate Docstring & Comments for below code
+public class AddNumbers {
+    public static void main(String[] args) {
+        System.out.println("Sum: " + (5 + 10)); // Directly adding and printing the result
+    }
+}
+
+2) Create table descriptions from schema
+
+Could  you please write the table description and schema for employee table for below columns
+                    (Age: Int, Attrition: String,	
+                    BusinessTravel:String,	DailyRate: Int, 
+                    Department:String,	DistanceFromHome:Int,	
+                    Education: Int,	    EducationField:String,	
+                    EmployeeCount:Int,	EmployeeNumber:Int, 
+                    EnvironmentSatisfaction:Int,	Gender:String,	
+                    HourlyRate:Int, 	JobInvolvement:Int, 	
+                    JobLevel:Int, 	JobRole:String, 	
+                    JobSatisfaction:Int,	MaritalStatus:String, 	
+                    MonthlyIncome:Int,	MonthlyRate:Int,	
+                    NumCompaniesWorked:Int,	Over18:String,  	
+                    OverTime:String,	PercentSalaryHike:Int, 	
+                    PerformanceRating:Int,	RelationshipSatisfaction:Int,	
+                    StandardHours:Int,	StockOptionLevel:Int,	
+                    TotalWorkingYears:Int,	TrainingTimesLastYear:Int,	
+                    WorkLifeBalance:Int,	YearsAtCompany:Int,	
+                    YearsInCurrentRole:Int,	YearsSinceLastPromotion:Int,	
+                    YearsWithCurrManager:Int)
+
+
+3) Summarize pipeline workflows
+
+Could you please summarize pipeline for CSV to Database ETL workflow
+
+4) Draft README files or wiki content
+
+Could you draft readme file for employee table with below columns 
+                    (Age: Int, Attrition: String,	
+                    BusinessTravel:String,	DailyRate: Int, 
+                    Department:String,	DistanceFromHome:Int,	
+                    Education: Int,	    EducationField:String,	
+                    EmployeeCount:Int,	EmployeeNumber:Int, 
+                    EnvironmentSatisfaction:Int,	Gender:String,	
+                    HourlyRate:Int, 	JobInvolvement:Int, 	
+                    JobLevel:Int, 	JobRole:String, 	
+                    JobSatisfaction:Int,	MaritalStatus:String, 	
+                    MonthlyIncome:Int,	MonthlyRate:Int,	
+                    NumCompaniesWorked:Int,	Over18:String,  	
+                    OverTime:String,	PercentSalaryHike:Int, 	
+                    PerformanceRating:Int,	RelationshipSatisfaction:Int,	
+                    StandardHours:Int,	StockOptionLevel:Int,	
+                    TotalWorkingYears:Int,	TrainingTimesLastYear:Int,	
+                    WorkLifeBalance:Int,	YearsAtCompany:Int,	
+                    YearsInCurrentRole:Int,	YearsSinceLastPromotion:Int,	
+                    YearsWithCurrManager:Int)
+
+
+Learning & Knowledge Retrieval
+======================
+
+1) Explain technical concepts (e.g., z-indexing, joins)
+
+Could you please explain the technical concepts of Z-Indexing in simple form
+
+2) Compare tools (e.g., Kafka vs RabbitMQ)
+
+Compare Kafka vs RabbitMQ in table format
+
+3) Provide curated learning paths
+
+Provide curated learning paths for Apache Spark
+
+4) Quiz-style practice sessions
+
+10 Quiz-style practice sessions for Apache Spark
+

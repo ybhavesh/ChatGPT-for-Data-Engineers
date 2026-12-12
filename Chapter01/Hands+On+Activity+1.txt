@@ -1,0 +1,157 @@
+Coding Assistant
+===========
+
+1) Generate boilerplate code  
+
+"Generate boilerplate code for Apache Spark to convert Account id columns to Hash formated in scala"
+
+2) Convert SQL to PySpark   
+
+"Convert the following SQL query to equivalent PySpark DataFrame code  
+SELECT department, COUNT(*) as dept_count FROM employees GROUP BY department;"
+
+
+3) Suggest optimized query Logic
+
+Suggest some optimized query logic for below query to Avoid Repeated Subqueries
+
+SELECT AVG(total) FROM (SELECT customer_id, SUM(amount) AS total FROM orders GROUP BY customer_id);
+SELECT MAX(total) FROM (SELECT customer_id, SUM(amount) AS total FROM orders GROUP BY customer_id);
+
+
+4) Debug code snippets
+
+Suggest some Debug code snippets for below Java code to fix the error also include java library
+
+int x = 10;
+int y = 0;
+
+System.out.println("DEBUG: x = " + x);
+System.out.println("DEBUG: y = " + y);
+
+int result = x / y;  // Will throw exception
+
+
+Data Cleaning & Transformation
+======================
+
+5) Pandas transformation
+
+Create a complete python Pandas code to transform the salary column to a new column, salary + 10%, which indicates Salary of year 2025
+
+6) Spark Transformation
+
+Spark transformations are operations on RDDs, DataFrames, or Datasets that produce a new dataset.
+
+Prompt:
+Write an Apache Spark code in Python to add date and time column at the end of data set
+The Dataset has column Name, Salary, Dept 
+
+
+7) Regex patterns
+
+Write a regex pattern code in scala to fetch IP Address from detail columns below is the column and data 
+Name, Dept, detail
+Adam, OPS, 108system10.20.40.144
+Sam, Finance, 105system192.168.1.1
+Tom, Helpdesk, 103system255.255.255.104 
+
+8) Unit Test scaffolding
+
+Prompt 1
+
+Write some Unit Test case for fetch IP Address from detail columns below is the column and data 
+Name, Dept, detail
+Adam, OPS, 108system10.20.40.144
+Sam, Finance, 105system192.168.1.1
+Tom, Helpdesk, 103system255.255.255.104 
+
+Prompt 2
+
+Yes add negative tests case too
+
+
+Documentation & Metadata Generation
+==========================
+
+9) Generate Docstring & Comments
+
+Could you please Generate Docstring & Comments for adding 2 number in python
+
+10) Describe table schemas
+
+Could  you please write the table schema for employee
+                    (Age: Int, Attrition: String,	
+                    BusinessTravel:String,	DailyRate: Int, 
+                    Department:String,	DistanceFromHome:Int,	
+                    Education: Int,	    EducationField:String,	
+                    EmployeeCount:Int,	EmployeeNumber:Int, 
+                    EnvironmentSatisfaction:Int,	Gender:String,	
+                    HourlyRate:Int, 	JobInvolvement:Int, 	
+                    JobLevel:Int, 	JobRole:String, 	
+                    JobSatisfaction:Int,	MaritalStatus:String, 	
+                    MonthlyIncome:Int,	MonthlyRate:Int,	
+                    NumCompaniesWorked:Int,	Over18:String,  	
+                    OverTime:String,	PercentSalaryHike:Int, 	
+                    PerformanceRating:Int,	RelationshipSatisfaction:Int,	
+                    StandardHours:Int,	StockOptionLevel:Int,	
+                    TotalWorkingYears:Int,	TrainingTimesLastYear:Int,	
+                    WorkLifeBalance:Int,	YearsAtCompany:Int,	
+                    YearsInCurrentRole:Int,	YearsSinceLastPromotion:Int,	
+                    YearsWithCurrManager:Int)
+
+11) Summarize data models
+
+Could you please summarize the below data model
+
+Company
+   ├── IT Department
+   │     ├── Employee: John Doe
+   │     └── Employee: Alice Smith
+   └── HR Department
+         ├── Employee: Jane Doe
+         └── Employee: Sam Black
+
+12) Draft README files
+
+Could you draft readme file for employee table with below columns 
+                    (Age: Int, Attrition: String,	
+                    BusinessTravel:String,	DailyRate: Int, 
+                    Department:String,	DistanceFromHome:Int,	
+                    Education: Int,	    EducationField:String,	
+                    EmployeeCount:Int,	EmployeeNumber:Int, 
+                    EnvironmentSatisfaction:Int,	Gender:String,	
+                    HourlyRate:Int, 	JobInvolvement:Int, 	
+                    JobLevel:Int, 	JobRole:String, 	
+                    JobSatisfaction:Int,	MaritalStatus:String, 	
+                    MonthlyIncome:Int,	MonthlyRate:Int,	
+                    NumCompaniesWorked:Int,	Over18:String,  	
+                    OverTime:String,	PercentSalaryHike:Int, 	
+                    PerformanceRating:Int,	RelationshipSatisfaction:Int,	
+                    StandardHours:Int,	StockOptionLevel:Int,	
+                    TotalWorkingYears:Int,	TrainingTimesLastYear:Int,	
+                    WorkLifeBalance:Int,	YearsAtCompany:Int,	
+                    YearsInCurrentRole:Int,	YearsSinceLastPromotion:Int,	
+                    YearsWithCurrManager:Int)
+
+
+Interview & Learning Buddy
+===================
+
+
+13) Practice Mock interview
+
+I am preparing for a mock interview for a Data Engineer for 2 year experience please ask question one by one
+
+I am Data Engineer with 2 years experience worked on Telecom churn project 
+
+Data pipeline stack (Apache Spark, Scala, SparkML, Databricks)
+
+14) Explain complex topics simply
+
+Could you please explain CAP Theorem in simple language
+
+15) Recommend learning paths
+
+Could you please  Recommend learning paths for Kafka
+Could you please  Recommend learning paths for Data Engineering
