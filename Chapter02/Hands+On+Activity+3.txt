@@ -1,0 +1,66 @@
+Why Prompts Matter in Data Work
+
+1) Automate repetitive SQL & Python tasks
+
+Please provide Python code to pull fresh SQL data and update dashboards on Daily Basis
+
+2) Speed up EDA & documentation 
+
+Could you please do EDA for Customer Data Analysis  and do Documentation for the same
+
+3) Save time with formatting, summaries
+
+Could you please write a Project Document on the Customer Data Analysis 
+
+4) Translate between technical & non-technical
+
+Write a Technical Document on Project Customer Data Analysis 
+Write the above document for non technical professional
+
+
+SQL Query Generation
+===============
+
+Act as a data engineer. Given a table sales(id, product, amount, sale_date), write a SQL query to get total monthly revenue per product.
+
+
+Data Cleaning Suggestions
+==================
+
+Act as a data analyst. Given the sample data below, list 5 data quality issues and suggest cleaning strategies.
+
+Dataset Documentation
+===============
+
+You are a technical writer. Based on this schema, generate a documentation table with column names, data types, and purpose.
+
+SQL from Schema
+============
+
+Act as a SQL expert. Here's a table: orders(order_id, customer_id, total_amount, order_date). Write a SQL query to calculate average order value by month.
+
+Expected Output:
+
+A SQL query using GROUP BY MONTH(order_date) and AVG(total_amount).
+
+Clean This CSV
+==========
+
+You are a data quality analyst. Given this sample CSV (below), identify 3 potential data quality issues and how to fix them."
+(Paste a sample table with missing values, duplicates, etc.)
+
+Prompt
+noc_regions.csv
+Spreadsheet
+identify 3 potential data quality issues and how to fix them.
+
+
+Summarize This Dataset
+=================
+
+noc_regions.csv
+Spreadsheet
+summarize key insights in 3 bullet points. 
+
+
+
